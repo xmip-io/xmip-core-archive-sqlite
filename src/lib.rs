@@ -51,6 +51,7 @@ pub fn at(path: impl AsRef<Path>) -> SqlArchive<Sqlite> {
 }
 
 /// What `SQLite` does its own way.
+#[derive(Debug)]
 pub struct Sqlite;
 
 impl Database for Sqlite {
